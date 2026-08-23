@@ -1,0 +1,6 @@
+{
+  "name": "Zoya Assistant",
+  "description": "Zoya is a complete real-time AI voice assistant that understands natural-language commands and executes multi-step tasks across Android and a paired desktop.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
